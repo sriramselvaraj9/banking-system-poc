@@ -1,15 +1,7 @@
 {
   "version": 2,
-  "name": "banking-system-poc",
-  "builds": [
-    {
-      "src": "banking-ui/package.json",
-      "use": "@vercel/static-build",
-      "config": {
-        "distDir": "dist"
-      }
-    }
-  ],
+  "buildCommand": "cd banking-ui && npm install && npm run build",
+  "outputDirectory": "banking-ui/dist",
   "routes": [
     {
       "handle": "filesystem"
@@ -18,8 +10,5 @@
       "src": "/(.*)",
       "dest": "/index.html"
     }
-  ],
-  "buildCommand": "cd banking-ui && npm run build",
-  "outputDirectory": "banking-ui/dist",
-  "installCommand": "cd banking-ui && npm install"
+  ]
 }

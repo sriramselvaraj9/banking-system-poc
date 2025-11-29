@@ -35,7 +35,7 @@ export interface CardBalanceResponse {
 // API Functions
 export const apiService = {
   // Submit transaction - For demo purposes, simulate transaction processing
-  submitTransaction: async (request: TransactionRequest): Promise<TransactionResponse> => {
+  submitTransaction: async (_request: TransactionRequest): Promise<TransactionResponse> => {
     // Simulate API call delay
     await new Promise(resolve => setTimeout(resolve, 1000));
     
