@@ -1,23 +1,28 @@
 # Deployment Guide for Banking System POC
 
-## 🚀 Deployment Options
+## 🚀 Vercel Deployment (Recommended)
 
-### 1. Docker Deployment
+### Prerequisites
+- GitHub account
+- Vercel account (free tier available)
+- Node.js 18+ (for local development)
 
-#### Prerequisites
-- Docker
-- Docker Compose
-
-#### Build and Run with Docker
+### Deploy to Vercel
 ```bash
-# Build all services
-docker-compose up --build
+# 1. Push code to GitHub
+git push origin main
 
-# Run in background
-docker-compose up -d
+# 2. Import project in Vercel
+# - Go to vercel.com
+# - Click "New Project" 
+# - Import from GitHub
+# - Select your banking-system-poc repository
 
-# Stop services
-docker-compose down
+# 3. Configure build settings (automatic with vercel.json)
+# - Framework Preset: Vite
+# - Root Directory: ./
+# - Build Command: cd banking-ui && npm run build
+# - Output Directory: banking-ui/dist
 ```
 
 ### 2. Cloud Platform Deployment

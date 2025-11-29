@@ -61,6 +61,11 @@ dist
 dist-ssr
 *.local
 
+# Docker (removed for Vercel deployment)
+Dockerfile*
+docker-compose*.yml
+.dockerignore
+
 # IDE
 .vscode/
 .idea/
@@ -74,6 +79,9 @@ dist-ssr
 ._*
 .Spotlight-V100
 .Trashes
+
+# Deployment
+.vercel
 ehthumbs.db
 Thumbs.db
 
